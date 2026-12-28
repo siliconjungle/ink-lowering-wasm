@@ -5,8 +5,8 @@ version = "0.1.0"
 edition = "2021"
 publish = false
 [dependencies]
-ink-lowering-rust = { git = "https://github.com/siliconjungle/ink-lowering-rust", rev = "9c07f0ea00f07b453b58e457157fcbad4196e46f" }
-ink-abi = { git = "https://github.com/siliconjungle/ink-abi", rev = "fe1d769fa8093dfac563b258329c49ee511d7156" }
-ink-core = { git = "https://github.com/siliconjungle/ink-lang", rev = "5e09a789ce46608cd640f79cd6250c1365dfe7a4" }
+ink-lowering-rust = { git = "https://github.com/siliconjungle/ink-lowering-rust", rev = "cc820bd440c7abb8ddb95e00d6b3e911113da722" }
+ink-abi = { git = "https://github.com/siliconjungle/ink-abi", rev = "26aacc8504390d438d5fedfe5c8df80c4c3d6818" }
+ink-core = { git = "https://github.com/siliconjungle/ink-lang", rev = "fa2a743e8af5c73b4b544c626cf72292aa73cfd3" }
 
 [workspace]
